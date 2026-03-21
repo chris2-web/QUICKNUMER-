@@ -1,1 +1,1 @@
-# QUICKNUMER-
+TE AMO 
